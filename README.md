@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | **Kishore K** | **Reg. No.:** | **26009317** |
+| **Name:** | **Parameshwaran.C** | **Reg. No.:** | **26012482** |
 |---|---|---|---|
-| **Date:** | **25-11-2026** | **Batch / Section:** | **26ODJ088** |
+| **Date:** | **25-11-2026** | **Batch / Section:** | **26ODJ082** |
 
 ---
 
